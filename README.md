@@ -1,11 +1,5 @@
 <div align="center">
 
-# Hi, I'm shamisen 👋
-
-**独立开发者 · 专注极致轻量、零重依赖的原生系统工具、AI Agent 基础设施与 OpenWrt 插件**
-
-*Building ultra-lightweight, zero-dependency native Windows tools, AI Agent MCP hubs, and OpenWrt utilities.*
-
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/C++17-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++17" />
@@ -16,8 +10,6 @@
 </p>
 
 </div>
-
----
 
 ## Featured Projects · 主打开源项目
 
